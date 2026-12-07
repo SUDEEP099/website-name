@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart Food Processing Unit</title>
+
+<style>
+/* ---------- Whole page ---------- */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+/* ---------- Header ---------- */
+header {
+  background-color: green;
+  color: white;
+  padding: 15px;
+}
+header a {
+  color: white;
+  margin: 0 10px;
+}
+
+/* ---------- Sections ---------- */
+section {
+  padding: 30px 20px;
+}
+.gray {
+  background-color: #eeeeee;
+}
+h2 {
+  color: green;
+}
+
+/* ---------- Boxes ---------- */
+.box {
+  display: inline-block;
+  width: 180px;
+  border: 1px solid gray;
+  padding: 10px;
+  margin: 8px;
+  vertical-align: top;
+}
+
+/* ---------- Button ---------- */
+button, .button {
+  background-color: green;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  text-decoration: none;
+}
+
+/* ---------- Form ---------- */
+input, textarea {
+  width: 250px;
+  padding: 8px;
+  margin: 5px;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  background-color: green;
+  color: white;
+  padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+  <h2 style="color:white">Smart Food Unit</h2>
+  <a href="#about">About</a>
+  <a href="#process">Process</a>
+  <a href="#products">Products</a>
+  <a href="#contact">Contact</a>
+</header>
+
+<!-- HOME -->
+<section class="gray">
+  <h1>Safe, Clean and Smart Food Processing</h1>
+  <p>We use sensors and automation to turn fresh farm produce into hygienic, long-lasting food products.</p>
+  <a href="#process" class="button">See How It Works</a>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Us</h2>
+  <div class="box">
+    <h3>Farm to Pack</h3>
+    <p>We buy fresh produce from local farmers.</p>
+  </div>
+  <div class="box">
+    <h3>Quality First</h3>
+    <p>Every batch is tested before packing.</p>
+  </div>
+  <div class="box">
+    <h3>Low Waste</h3>
+    <p>Leftovers are reused as animal feed and compost.</p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="gray">
+  <h2>Our Processing Steps</h2>
+  <div class="box"><h3>1. Receiving</h3><p>Produce is weighed and checked.</p></div>
+  <div class="box"><h3>2. Cleaning</h3><p>Washing and sorting.</p></div>
+  <div class="box"><h3>3. Processing</h3><p>Cutting, drying or cooking.</p></div>
+  <div class="box"><h3>4. Packaging</h3><p>Sealed and labelled packs.</p></div>
+  <div class="box"><h3>5. Storage</h3><p>Kept in a cool warehouse.</p></div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <h2>Our Products</h2>
+  <div class="box"><h3>Tomato Puree</h3><p>No added colour or preservatives.</p></div>
+  <div class="box"><h3>Fruit Pulp</h3><p>Mango, guava and mixed fruit.</p></div>
+  <div class="box"><h3>Veggie Chips</h3><p>Light and crispy snack.</p></div>
+  <div class="box"><h3>Spice Powders</h3><p>Hygienically dried and ground.</p></div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="gray">
+  <h2>Contact Us</h2>
+  <!-- onsubmit shows a message, then return false stops the page reload -->
+  <form onsubmit="alert('Thank you! Your message has been received.'); return false;">
+    <input type="text" placeholder="Your name" required><br>
+    <input type="email" placeholder="Your email" required><br>
+    <textarea rows="4" placeholder="Your message" required></textarea><br>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>&copy; 2026 Smart Food Processing Unit</p>
+  <p>Web Designing (DCSE0152) project by Group F6, NIET Greater Noida</p>
+  <p>Team: Sudeep Kumar, Sumeet Chahar, Sundus Aftab, Subhash Yadav, Sunny Kumar</p>
+</footer>
+
+</body>
+</html>
